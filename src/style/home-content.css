@@ -1,0 +1,58 @@
+.home-content-layout {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+}
+
+.home-content-main {
+  flex: 0 0 76.47%;
+  /* 65% of total screen / 85% of content area */
+  max-width: 76.47%;
+  padding-right: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-content-main-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.home-content-title {
+  margin-bottom: 1rem;
+}
+
+.home-content-description {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.home-content-results {
+  flex: 0 0 23.53%;
+  /* 20% of total screen / 85% of content area */
+  max-width: 23.53%;
+  max-height: 100%;
+  padding-left: 0.75rem;
+  overflow: auto;
+}
+
+.home-content-results-title {
+  margin-bottom: 1rem;
+  color: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+  .home-content-layout {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .home-content-main,
+  .home-content-results {
+    flex: 1 1 auto;
+    max-width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}

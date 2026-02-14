@@ -1,0 +1,102 @@
+.middle-description {
+  width: 100%;
+}
+
+.middle-description-block {
+  margin-bottom: 1rem;
+}
+
+.middle-description-feedback {
+  color: #ffffff;
+}
+
+.middle-description-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.middle-description-column {
+  flex: 1 1 250px;
+  min-width: 0;
+}
+
+.middle-description-title {
+  margin-bottom: 0.5rem;
+}
+
+.middle-description-title-success {
+  color: #198754;
+}
+
+.middle-description-title-warning {
+  color: #ffc107;
+}
+
+.middle-description-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.middle-description-item {
+  position: relative;
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+}
+
+.middle-description-item::before {
+  position: absolute;
+  left: 0;
+  content: "\2022";
+}
+
+.middle-description-item-success {
+  color: #198754;
+}
+
+.middle-description-item-warning {
+  color: #ffc107;
+}
+
+.middle-description-copy-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.middle-description-copy-btn {
+  border: 1px solid #6c757d;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: #d1d5db;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.middle-description-copy-btn:hover {
+  background-color: #6c757d;
+  color: #ffffff;
+}
+
+.middle-description-output {
+  border-radius: 0.375rem;
+  padding: 0.5rem;
+  background-color: #f8f9fa;
+  color: #212529;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.middle-description-empty {
+  color: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+  .middle-description-grid {
+    flex-direction: column;
+  }
+}

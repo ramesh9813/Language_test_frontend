@@ -1,0 +1,113 @@
+.middle-tabs {
+  margin-bottom: 0;
+}
+
+.middle-tabs-list {
+  display: flex;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.middle-tabs-item {
+  border: 1px solid #444;
+  border-right: none;
+  border-radius: 0;
+  padding: 0.35rem 0.65rem;
+  background-color: #2a2f36;
+  color: #dddddd;
+  font-size: 0.875rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.middle-tabs-item:first-child {
+  border-top-left-radius: 0.375rem;
+  /* Removed border-bottom-left-radius for attached look */
+}
+
+.middle-tabs-item:last-child {
+  border-right: 1px solid #444;
+  border-top-right-radius: 0.375rem;
+  /* Removed border-bottom-right-radius for attached look */
+}
+
+.middle-tabs-item.active {
+  border-color: var(--app-accent);
+  background-color: var(--app-accent);
+  color: #ffffff;
+}
+
+.middle-tabs-new-test {
+  border-color: #000000;
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.middle-tabs-new-test.active {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 1px #ffffff inset;
+}
+
+.middle-history-loading {
+  margin-top: 0.5rem;
+  color: #cbd5e1;
+  font-size: 0.8rem;
+}
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.middle-textarea {
+  width: 100%;
+  min-height: 420px;
+  resize: vertical;
+  border: 1px solid #ced4da;
+  border-radius: 0.375rem;
+  border-top-left-radius: 0;
+  /* Attach to tabs */
+  border-top-right-radius: 0;
+  /* Attach to tabs */
+  padding: 0.5rem 0.75rem;
+  background-color: #ffffff;
+  color: #111111;
+  line-height: 1.5;
+}
+
+.middle-textarea:focus {
+  border-color: var(--app-accent);
+  outline: 2px solid rgba(139, 92, 246, 0.35);
+  outline-offset: 1px;
+}
+
+.middle-submit-btn {
+  align-self: flex-start;
+  border: none;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  background-color: var(--app-accent);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.middle-submit-btn:hover:not(:disabled) {
+  background-color: var(--app-accent-hover);
+}
+
+.middle-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.middle-last-submitted {
+  margin-top: 10px;
+  color: #666666;
+  font-size: 12px;
+}
